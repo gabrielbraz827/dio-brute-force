@@ -1,0 +1,6 @@
+admin
+msfadmin
+user
+service
+postgres
+backup

